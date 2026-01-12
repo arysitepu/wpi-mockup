@@ -1,0 +1,221 @@
+   :root{
+  --bg:#ffffff;
+  --surface:#c1c1c2;
+  --text:#1f2933;
+  --muted:#6b7280;
+  --primary:#0ea5e9;
+  --nav:#ffffff;
+}
+
+body.dark{
+  --bg:#0b1220;
+  --surface:#111827;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+  --primary:#38bdf8;
+  --nav:#0b1220;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s ease;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+  background:rgba(11,18,32,.85);
+  backdrop-filter:blur(10px);
+}
+.navbar-brand{
+  font-weight:600;
+  letter-spacing:.5px;
+}
+
+/* ================= HERO CAROUSEL ================= */
+#hero .carousel-item{
+  min-height:calc(100vh - 80px);
+  margin-top:80px;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.65),rgba(0,0,0,.85));
+}
+
+.hero-content{
+  position:relative;
+  text-align:center;
+  max-width:760px;
+  width:100%;
+  padding:0 24px;
+  color:#fff;
+}
+
+.hero-content h1{
+  font-size:3.2rem;
+  font-weight:700;
+}
+
+.hero-content p{
+  font-size:1.1rem;
+  color:#e5e7eb;
+}
+
+/* ================= HERO MOBILE ================= */
+@media (max-width:768px){
+  #hero .carousel-item{
+    min-height:calc(85vh - 70px);
+    margin-top:70px;
+  }
+
+  .hero-content h1{font-size:2rem}
+  .hero-content p{font-size:.95rem}
+}
+
+/* ================= ABOUT SLIDER (LOCKED) ================= */
+#aboutSlider .carousel-item{
+  height:420px;
+  min-height:unset;
+  margin-top:0;
+  display:block;
+}
+
+#aboutSlider img{
+  height:420px;
+  object-fit:cover;
+}
+
+/* ================= CAROUSEL CONTROLS ================= */
+.carousel-control-prev,
+.carousel-control-next{
+  width:60px;
+  opacity:.9;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+  background-size:100% 100%;
+  filter:drop-shadow(0 4px 10px rgba(0,0,0,.6));
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover{
+  opacity:1;
+}
+
+/* ================= SECTION ================= */
+section{
+  padding:110px 0;
+}
+
+.section-title{
+  font-weight:600;
+  margin-bottom:1rem;
+}
+
+.section-desc{
+  color:var(--muted);
+  max-width:620px;
+  margin:auto;
+}
+
+/* ================= CARDS ================= */
+.feature-card{
+  background:var(--surface);
+  border-radius:18px;
+  padding:40px 30px;
+  height:100%;
+  transition:.35s ease;
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+/* ================= STATS ================= */
+#stats h2{
+  font-size:3rem;
+  font-weight:700;
+  color:var(--primary);
+}
+
+@media (max-width:768px){
+  #stats h2{font-size:2.4rem}
+}
+
+/* ================= FAQ ================= */
+.faq-btn{
+  text-decoration:none !important;
+  font-weight:500;
+  padding:20px 24px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:transparent;
+  color:var(--text);
+}
+
+.faq-btn,
+.faq-btn:hover,
+.faq-btn:focus{
+  color:var(--text);
+  outline:none;
+  box-shadow:none;
+}
+
+.faq-icon{
+  font-size:1.6rem;
+  font-weight:300;
+  transition:.3s ease;
+}
+
+.faq-btn:not(.collapsed) .faq-icon{
+  transform:rotate(45deg);
+}
+
+#faq .card-header{
+  background:none;
+  border:none;
+  padding:0;
+}
+
+#faq .card-body{
+  color:var(--muted);
+  padding:0 24px 24px;
+}
+
+.faq-btn:hover{
+  background:rgba(255,255,255,.03);
+  border-radius:12px;
+}
+
+/* ================= CTA ================= */
+.cta{
+  background:linear-gradient(135deg,#0ea5e9,#2563eb);
+  color:#fff;
+  border-radius:24px;
+  padding:80px 40px;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#020617;
+  color:#9ca3af;
+  padding:40px 0;
+}
+
+/* ================= BUTTON ================= */
+.theme-btn{
+  border-radius:20px;
+}
